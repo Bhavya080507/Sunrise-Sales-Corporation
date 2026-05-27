@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Sunrise Sales Corporation | Trusted Wholesale Plywood Supplier</title>
+  <meta name="description" content="Sunrise Sales Corporation is a trusted wholesale plywood supplier in India offering quality plywood, MDF, laminates, veneers, doors, and bulk delivery for contractors, interior designers, carpenters, and builders.">
+  <meta name="keywords" content="wholesale plywood supplier India, commercial plywood, marine plywood, MDF boards, laminates, veneers, flush doors, bulk plywood rates">
+  <meta name="robots" content="index,follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Sunrise Sales Corporation",
+      "address": "Khasra No. 48, 460 Nangloi, 10/1, near Metro Pillar no, Rajdhani Park, Mundka, Delhi, 110041",
+      "telephone": ["9871380629", "9818548000"],
+      "areaServed": "Delhi",
+      "description": "Trusted wholesale plywood supplier with quality-assured products, competitive prices, and bulk availability."
+    }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark">▦</span>
+        <span>Sunrise Sales Corporation</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#price-list">Price List</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-sm btn-primary nav-cta" href="tel:9818548000">Call Now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="Plywood warehouse and furniture manufacturing interior"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Wholesale Plywood Solutions</p>
+        <h1>Sunrise Sales Corporation</h1>
+        <p class="hero-tagline">
+          Trusted Wholesale Plywood Supplier
+          <span>Quality Plywood for Furniture, Interiors &amp; Construction</span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalogue">View Products</a>
+          <a class="btn btn-outline-light" href="tel:9871380629">Call Now</a>
+        </div>
+        <ul class="hero-metrics" aria-label="Business highlights">
+          <li>
+            <strong>20+ Years</strong>
+            <span>Industry Experience</span>
+          </li>
+          <li>
+            <strong>500+ Clients</strong>
+            <span>Contractors &amp; Designers</span>
+          </li>
+          <li>
+            <strong>Bulk Ready</strong>
+            <span>Fast Stock Dispatch</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section section-texture-light">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="section-kicker">About Us</p>
+          <h2>Trusted wholesale plywood partner for professionals</h2>
+          <p>
+            Sunrise Sales Corporation is a reliable supplier for contractors, interior designers, carpenters, builders, furniture makers, and retail shops seeking consistent quality and dependable service.
+          </p>
+          <ul class="feature-list">
+            <li>20+ years of experience in wholesale plywood supply</li>
+            <li>Trusted wholesale supplier with stable quality standards</li>
+            <li>Strict quality assurance on every dispatch</li>
+            <li>Competitive pricing with transparent quote structure</li>
+            <li>Bulk availability for project and retail requirements</li>
+            <li>Fast customer support and order assistance</li>
+          </ul>
+        </div>
+        <aside class="about-highlights reveal">
+          <article class="mini-card">
+            <h3>Quality Assurance</h3>
+            <p>Carefully sourced boards with reliable grades and finish consistency.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Bulk Supply Capacity</h3>
+            <p>Large stock position across popular thicknesses and board categories.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Quick Service</h3>
+            <p>Prompt communication for inquiries, quotes, and dispatch coordination.</p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalogue" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">Product Catalogue</p>
+          <h2>Explore product categories and specifications</h2>
+          <p>Built for quick inquiries and easy comparison across grades, thicknesses, and use cases.</p>
+        </header>
+
+        <div class="catalogue-controls reveal" role="region" aria-label="Product filters">
+          <label>
+            Search products
+            <input type="search" id="searchInput" placeholder="Search by name, grade, use case...">
+          </label>
+
+          <label>
+            Filter by category
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+            </select>
+          </label>
+
+          <label>
+            Filter by application
+            <select id="applicationFilter">
+              <option value="all">All Applications</option>
+            </select>
+          </label>
+        </div>
+
+        <p id="productResultCount" class="result-count" aria-live="polite"></p>
+        <div id="productsGrid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <section id="price-list" class="section section-texture-light">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">Price List</p>
+          <h2>Wholesale price reference</h2>
+          <p></p>
+        </header>
+
+        <div class="table-wrap reveal">
+          <table class="price-table" aria-label="Wholesale price list table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Sizes</th>
+                <th>Thickness</th>
+                <th>Grade / Type</th>
+                <th>Price Range</th>
+                <th>Primary Applications</th>
+              </tr>
+            </thead>
+            <tbody id="priceTableBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Prices may vary depending on market conditions.</p>
+        <p class="small-note"></p>
+      </div>
+    </section>
+
+    <section id="why-us" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">Why Choose Us</p>
+          <h2>Reliable supply, trusted quality, professional service</h2>
+        </header>
+        <div class="icon-cards">
+          <article class="icon-card reveal">
+            <div class="icon-badge">₹</div>
+            <h3>Wholesale Rates</h3>
+            <p>Competitive bulk pricing designed for contractors and project buyers.</p>
+          </article>
+          <article class="icon-card reveal">
+            <div class="icon-badge">✓</div>
+            <h3>Premium Quality</h3>
+            <p>Consistent board quality with dependable grade options.</p>
+          </article>
+          <article class="icon-card reveal">
+            <div class="icon-badge">▣</div>
+            <h3>Bulk Stock Availability</h3>
+            <p>Ready inventory in fast-moving sizes and thicknesses.</p>
+          </article>
+          <article class="icon-card reveal">
+            <div class="icon-badge">🤝</div>
+            <h3>Trusted by Contractors</h3>
+            <p>Preferred supplier for repeat project and site requirements.</p>
+          </article>
+          <article class="icon-card reveal">
+            <div class="icon-badge">⚖</div>
+            <h3>Competitive Pricing</h3>
+            <p>Balanced value with clear quotations and category-wise options.</p>
+          </article>
+          <article class="icon-card reveal">
+            <div class="icon-badge">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>Quick dispatch support for urgent and scheduled deliveries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-texture-light">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">Gallery</p>
+          <h2>Warehouse, stock, and real application visuals</h2>
+          <p></p>
+        </header>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse1.png" alt="Large plywood warehouse with stacked boards" loading="lazy" decoding="async">
+            <figcaption>Warehouse stacking</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse2.png" alt="Interior wood furniture finish close-up" loading="lazy" decoding="async">
+            <figcaption>Warehouse stacking</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse3.png" alt="Modern room with wooden panel finishing" loading="lazy" decoding="async">
+            <figcaption>Stock</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse4.png" alt="Workshop and plywood cutting process" loading="lazy" decoding="async">
+            <figcaption>Warehouse stacking</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse5.png" alt="Modular kitchen furniture made from plywood" loading="lazy" decoding="async">
+            <figcaption>Stock</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/warehouse6.png" alt="Truck loading and wood material logistics" loading="lazy" decoding="async">
+            <figcaption>Stock</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-texture-light">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </header>
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">How do you ensure product quality?</button>
+            <div class="faq-answer">
+              <p>We source from trusted manufacturers, maintain category-wise quality checks, and guide buyers on grades suitable for each application.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">What sizes and thickness options are available?</button>
+            <div class="faq-answer">
+              <p>All sizes and thicknesses available!</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Do you provide delivery support?</button>
+            <div class="faq-answer">
+              <p>Yes, we support delivery coordination for local and bulk dispatch requirements based on order size and destination.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Can I place bulk orders for projects?</button>
+            <div class="faq-answer">
+              <p>Absolutely. We specialize in bulk orders for contractors, builders, retailers, and furniture workshops.</p>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">How is pricing decided?</button>
+            <div class="faq-answer">
+              <p>Pricing is based on category, thickness, grade, volume, and market movement. Contact us for a tailored quotation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="section">
+      <div class="container contact-layout">
+        <div class="contact-info reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>Inquiry and support</h2>
+          <p>This website is for product showcase and inquiries only. No online ordering.</p>
+          <ul class="contact-list">
+            <li><strong>Business Name:</strong> Sunrise Sales Corporation</li>
+            <li><strong>Address:</strong> Khasra No. 48, 460 Nangloi, 10/1, near Metro Pillar no, Rajdhani Park, Mundka, Delhi, 110041</li>
+            <li><strong>Krishan Bansal:</strong> <a href="tel:9871380629">9871380629</a></li>
+            <li><strong>Vikas Aggarwal:</strong> <a href="tel:9818548000">9818548000</a></li>
+            <li><strong>Business Hours:</strong> Mon–Sat, 9:00 AM – 9:00 PM</li>
+          </ul>
+          <a class="btn btn-whatsapp-inline" href="https://wa.me/919818548000?text=Hello%2C%20I%20want%20a%20price%20quote%20for%20plywood." target="_blank" rel="noopener">WhatsApp Contact</a>
+        </div>
+
+        <div class="contact-side reveal">
+          <div class="map-card">
+            <iframe title="Business location map" src="https://www.google.com/maps?q=Sunrise%20Sales%20Corporation%20Nangloi&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+  
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Sunrise Sales Corporation</h3>
+        <p>Trusted wholesale plywood supplier for furniture, interiors, and construction needs.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#catalogue">Product Catalogue</a></li>
+          <li><a href="#price-list">Price List</a></li>
+          <li><a href="#quote">Request Quote</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Details</h4>
+        <ul>
+          <li>Khasra No. 48, 460 Nangloi, 10/1, near Metro Pillar no, Rajdhani Park, Mundka, Delhi, 110041</li>
+          <li><a href="tel:9871380629">9871380629</a></li>
+          <li><a href="tel:9818548000">9818548000</a></li>
+        </ul>
+      </div>
+      
+    </div>
+    <p class="copyright">© <span id="year"></span> Sunrise Sales Corporation. All rights reserved.</p>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919818548000?text=Hello%2C%20I%20want%20more%20details%20about%20your%20plywood%20products." target="_blank" rel="noopener" aria-label="Open WhatsApp chat">
+    <span class="wa-dot">●</span>
+    <span>WhatsApp</span>
+  </a>
+
+</body>
+</html>
